@@ -1,0 +1,52 @@
+.box
+{
+    margin: 20px;
+    background-color: rgb(0, 255, 94);
+    border-radius: 10px;
+    text-align: center;
+    padding-top: 25%;
+    border-color: black;
+    border-width: 10px;
+}
+
+.container
+{
+    height: 800px;
+    display: grid;
+    grid-template-columns: 200px 200px 200px;
+    grid-template-rows: 200px 200px 200px;
+    grid-template-areas:
+    "box-1 box-2 box-2" 
+    "box-1 box-3 box-4" 
+    "box-1 box-5 box-5" 
+    "box-6 box-6 box-6" 
+    ;
+}
+
+
+@media screen and (max-width: 768px)
+{
+    .container
+    {
+        flex-direction: column;
+    }
+       
+}
+
+
+
+/* Tablet screens
+@media screen and (max-width: 800px) and (max-width: 400px){
+.box
+{
+background-color: lightblue;
+} */
+
+/* Mobile screens
+@media screen and (max-width: 400px) {
+.box 
+{
+background-color: lightpink;
+}
+}
+} */
